@@ -1,6 +1,6 @@
 # Raafat Ashraf (رأفت أشرف)
 
-**Founder & Chief Software Architect at [DoGether Tech](https://dogethertech.com/software-company)**  
+**Founder & Chief Software Architect at [DoGether Tech](https://dogethertech.com/software-company)**
 *Architecting Custom Next.js Web Platforms, Cross-Platform Flutter Apps & Offline-First Retail POS/ERP Systems in Egypt & MENA*
 
 [![Egypt Software Gateway](https://img.shields.io/badge/DoGether_Tech-Software_Company_Egypt-087d69?style=flat-square)](https://dogethertech.com/software-company)
@@ -24,9 +24,9 @@
 
 - **[Interactive Software Scope of Work (SOW) Calculator](https://dogethertech.com/tools/scope-calculator)**
 - **[36-Month Custom Build vs. SaaS TCO Calculator](https://dogethertech.com/tools/tco-calculator)**
-- **[POS Thermal Hardware & Offline Readiness Checker](https://dogethertech.com/tools/pos-hardware-checker)**
+- **[POS Thermal Hardware & Offline Readiness Checker](https://dogethertech.com/tools/pos-hardware-compatibility)**
 - **[Technical Architecture Studies & System Teardowns](https://dogethertech.com/technical-studies)**
-- **[Selected Delivered Case Studies (`40+` Projects)](https://dogethertech.com/work)**
+- **[Delivered Case Studies & Systems](https://dogethertech.com/work)**
 
 ---
 
